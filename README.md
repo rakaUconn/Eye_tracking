@@ -69,3 +69,8 @@ C-mount), designed and simulated in Optiland (`src/imx636/`, results in `results
 **AC254-100-B (reversed) + iris + AC254-040-B**, m = 0.30 (eye field 20.7 × 11.7 mm, 16.2 µm per pixel), working f/2.1,
 eye → lens 135 mm. Lenses and spacing were chosen to maximise the P4 peak-pixel signal over ±1 mm of eye depth, with an
 LED about 20° off axis so P1 and P4 never overlap over −15°…+20° of gaze. This does not replace the selected Lux19HS design above.
+
+### Narrow-field variant (11.9 × 6.7 mm at −0.522×) — Design F
+`docs/IMX636_FOV12_DESIGN.md`: **AC254-100-B (reversed) + AC254-050-B**, working f/2.0, eye → lens 94 mm, 9.3 µm of eye per
+pixel. P4 is about 11 px wide, and the score is 1.65 (≥96 % in a 24-build Monte Carlo). The 6.7 mm height keeps P4 in frame
+only for about ±6.5° of vertical gaze; rotate the camera 90° if you need more vertical range.

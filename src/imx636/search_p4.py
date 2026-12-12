@@ -7,7 +7,7 @@ from imxsys import *
 from p4metric import p4_metrics, working_na
 from search_pair import abcd, nidx
 M_T = float(os.environ.get("M_T", 0.30)); S_EYE = float(os.environ.get("S_EYE", 0.10))
-HALO_MAX = float(os.environ.get("HALO_MAX", 66.0))
+HALO_MAX = float(os.environ.get("HALO_MAX", 220.0 * M_T))   # ~2 deg of gaze on the sensor
 FW = np.array([0.4, 0.2, 0.2, 0.2])
 def solve_layout_parts(parts, gaps_tot):
     M = abcd(*parts[0])
@@ -66,7 +66,7 @@ if __name__ == "__main__":
     jobs = []
     for n1, n2 in itertools.product(L1s, L2s):
         r = LIB[n2]["efl"] / LIB[n1]["efl"]
-        if not (0.2 <= r <= 0.45): continue
+        if not (0.65 * M_T <= r <= 1.5 * M_T): continue
         for fl1, fl2 in itertools.product((True, False), (False,)):   # L2 curved side to the stop (other way was 2-3x worse)
             jobs.append(([(n1, fl1), (n2, fl2)], "pair"))
     res = []

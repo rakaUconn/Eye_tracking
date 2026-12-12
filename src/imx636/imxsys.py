@@ -7,13 +7,15 @@ LIB = load()
 PIX = 4.86e-3; SX, SY = 6.221, 3.499           # mm
 WL = (0.83, 0.85, 0.87)                       # 850 nm LED band (~40 nm FWHM)
 COVER_T, COVER_GAP = 0.5, 0.7                  # IMX636 cover glass (assumed) and gap to die
+M_DESIGN = float(__import__('os').environ.get('M_T', 0.30))   # design magnification (env M_T)
 CLEAR = 0.90                                   # clear aperture fraction of mechanical diameter
 
-def build(parts, gaps, wd, stop_after, stop_d, img_gap=None, m_field=0.30, wl=WL, field_scale=1.0):
+def build(parts, gaps, wd, stop_after, stop_d, img_gap=None, m_field=None, wl=WL, field_scale=1.0):
     """parts: list of (name, flip) eye -> sensor. gaps: one entry per air space between parts; the air space
     that holds the stop (after part index stop_after) is a tuple (a, b) = (part -> stop, stop -> next part).
     stop_d is the stop DIAMETER (optiland float_by_stop_size); lens clear apertures are 90 % of the
     mechanical diameter. wd = eye (P1/P4 mid-plane) -> first vertex; img_gap = last vertex -> cover glass."""
+    m_field = M_DESIGN if m_field is None else m_field
     o = optic.Optic()
     o.surfaces.add(index=0, radius=np.inf, thickness=wd)
     idx = 1
