@@ -1,0 +1,1060 @@
+{
+ "AC127-019-B": {
+  "D": 12.7,
+  "efl": 19.0,
+  "R": [
+   12.4,
+   -10.0,
+   -48.8
+  ],
+  "t": [
+   5.0,
+   1.5
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC127-025-B": {
+  "D": 12.7,
+  "efl": 25.0,
+  "R": [
+   12.0,
+   -12.9,
+   151.7
+  ],
+  "t": [
+   4.7,
+   1.5
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC127-030-B": {
+  "D": 12.7,
+  "efl": 30.0,
+  "R": [
+   12.4,
+   -14.0,
+   65.3
+  ],
+  "t": [
+   4.7,
+   1.5
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC127-040-B": {
+  "D": 12.7,
+  "efl": 40.0,
+  "R": [
+   26.12,
+   -21.28,
+   -137.09
+  ],
+  "t": [
+   3.5,
+   1.5
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: distinct B prescription"
+ },
+ "AC127-050-B": {
+  "D": 12.7,
+  "efl": 50.0,
+  "R": [
+   16.0,
+   -18.4,
+   44.6
+  ],
+  "t": [
+   4.0,
+   1.5
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC127-075-B": {
+  "D": 12.7,
+  "efl": 75.0,
+  "R": [
+   23.2,
+   -27.9,
+   66.7
+  ],
+  "t": [
+   3.0,
+   1.5
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC254-030-B": {
+  "D": 25.4,
+  "efl": 30.0,
+  "R": [
+   21.09,
+   -16.18,
+   -79.08
+  ],
+  "t": [
+   12.0,
+   2.0
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: distinct B prescription"
+ },
+ "AC254-035-B": {
+  "D": 25.4,
+  "efl": 35.0,
+  "R": [
+   24.0,
+   -19.1,
+   -102.1
+  ],
+  "t": [
+   10.0,
+   2.0
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC254-040-B": {
+  "D": 25.4,
+  "efl": 40.0,
+  "R": [
+   26.12,
+   -21.28,
+   -137.09
+  ],
+  "t": [
+   10.0,
+   2.0
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: distinct B prescription"
+ },
+ "AC254-045-B": {
+  "D": 25.4,
+  "efl": 45.0,
+  "R": [
+   31.2,
+   -25.9,
+   -130.6
+  ],
+  "t": [
+   9.0,
+   2.0
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC254-050-B": {
+  "D": 25.4,
+  "efl": 50.0,
+  "R": [
+   33.55,
+   -27.05,
+   -125.6
+  ],
+  "t": [
+   9.0,
+   2.0
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: distinct B prescription"
+ },
+ "AC254-060-B": {
+  "D": 25.4,
+  "efl": 60.0,
+  "R": [
+   41.7,
+   -25.9,
+   -230.7
+  ],
+  "t": [
+   8.0,
+   2.5
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF10"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC254-075-B": {
+  "D": 25.4,
+  "efl": 75.0,
+  "R": [
+   36.9,
+   -42.17,
+   417.8
+  ],
+  "t": [
+   7.6,
+   1.8
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: thickness differs from repo stock.py (4.5/2.1 vs 7.6/1.8)"
+ },
+ "AC254-100-B": {
+  "D": 25.4,
+  "efl": 100.0,
+  "R": [
+   66.68,
+   -53.7,
+   -259.41
+  ],
+  "t": [
+   4.0,
+   1.5
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: distinct B prescription"
+ },
+ "AC254-125-B": {
+  "D": 25.4,
+  "efl": 125.0,
+  "R": [
+   36.9,
+   -47.5,
+   108.6
+  ],
+  "t": [
+   5.0,
+   3.0
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC254-150-B": {
+  "D": 25.4,
+  "efl": 150.0,
+  "R": [
+   83.6,
+   -89.33,
+   -1330.5
+  ],
+  "t": [
+   5.0,
+   2.5
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: distinct B prescription"
+ },
+ "AC254-200-B": {
+  "D": 25.4,
+  "efl": 200.0,
+  "R": [
+   106.4,
+   -96.6,
+   2000.0
+  ],
+  "t": [
+   4.0,
+   3.0
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF10"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: distinct B prescription"
+ },
+ "AC254-250-B": {
+  "D": 25.4,
+  "efl": 250.0,
+  "R": [
+   137.1,
+   -111.5,
+   -459.2
+  ],
+  "t": [
+   4.0,
+   2.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC254-300-B": {
+  "D": 25.4,
+  "efl": 300.0,
+  "R": [
+   165.2,
+   -137.1,
+   -557.4
+  ],
+  "t": [
+   4.0,
+   2.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC254-400-B": {
+  "D": 25.4,
+  "efl": 400.0,
+  "R": [
+   219.8,
+   -181.6,
+   -738.5
+  ],
+  "t": [
+   3.5,
+   2.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC254-500-B": {
+  "D": 25.4,
+  "efl": 500.0,
+  "R": [
+   337.3,
+   -186.8,
+   -557.4
+  ],
+  "t": [
+   3.5,
+   2.0
+  ],
+  "g": [
+   "N-BK7",
+   "SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC300-050-B": {
+  "D": 30.0,
+  "efl": 50.0,
+  "R": [
+   41.7,
+   -22.7,
+   -75.7
+  ],
+  "t": [
+   10.0,
+   2.0
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC300-080-B": {
+  "D": 30.0,
+  "efl": 80.0,
+  "R": [
+   29.4,
+   -33.9,
+   97.7
+  ],
+  "t": [
+   9.5,
+   2.0
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC300-100-B": {
+  "D": 30.0,
+  "efl": 100.0,
+  "R": [
+   33.5,
+   -39.2,
+   100.7
+  ],
+  "t": [
+   8.5,
+   2.2
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC508-075-B": {
+  "D": 50.8,
+  "efl": 75.0,
+  "R": [
+   49.9,
+   -39.1,
+   -230.7
+  ],
+  "t": [
+   19.0,
+   2.5
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC508-080-B": {
+  "D": 50.8,
+  "efl": 80.0,
+  "R": [
+   47.2,
+   -43.2,
+   -640.7
+  ],
+  "t": [
+   18.0,
+   2.5
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC508-100-B": {
+  "D": 50.8,
+  "efl": 100.0,
+  "R": [
+   44.7,
+   -48.3,
+   259.4
+  ],
+  "t": [
+   17.0,
+   2.5
+  ],
+  "g": [
+   "N-BAF10",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC508-150-B": {
+  "D": 50.8,
+  "efl": 150.0,
+  "R": [
+   112.2,
+   -95.9,
+   -325.1
+  ],
+  "t": [
+   10.0,
+   3.2
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: repo Design 3/4A prescription (models ~1% long)"
+ },
+ "AC508-200-B": {
+  "D": 50.8,
+  "efl": 200.0,
+  "R": [
+   67.1,
+   -87.6,
+   234.3
+  ],
+  "t": [
+   12.0,
+   3.0
+  ],
+  "g": [
+   "N-LAK22",
+   "N-SF6HT"
+  ],
+  "kind": "achromat-B",
+  "trust": "LOW: prescription identical to the C-coated part in the source"
+ },
+ "AC508-250-B": {
+  "D": 50.8,
+  "efl": 250.0,
+  "R": [
+   131.2,
+   -116.0,
+   -538.1
+  ],
+  "t": [
+   9.5,
+   3.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC508-300-B": {
+  "D": 50.8,
+  "efl": 300.0,
+  "R": [
+   153.7,
+   -139.9,
+   -706.8
+  ],
+  "t": [
+   8.8,
+   3.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC508-400-B": {
+  "D": 50.8,
+  "efl": 400.0,
+  "R": [
+   292.3,
+   -148.9,
+   -398.5
+  ],
+  "t": [
+   8.0,
+   3.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC508-500-B": {
+  "D": 50.8,
+  "efl": 500.0,
+  "R": [
+   382.5,
+   -182.1,
+   -471.2
+  ],
+  "t": [
+   7.5,
+   3.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC508-750-B": {
+  "D": 50.8,
+  "efl": 750.0,
+  "R": [
+   398.6,
+   -343.7,
+   -1544.5
+  ],
+  "t": [
+   6.8,
+   3.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC508-1000-B": {
+  "D": 50.8,
+  "efl": 1000.0,
+  "R": [
+   757.9,
+   -364.7,
+   -954.2
+  ],
+  "t": [
+   6.2,
+   3.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC750-200-B": {
+  "D": 75.0,
+  "efl": 200.0,
+  "R": [
+   106.8,
+   -92.0,
+   -410.0
+  ],
+  "t": [
+   16.0,
+   4.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC750-300-B": {
+  "D": 75.0,
+  "efl": 300.0,
+  "R": [
+   154.5,
+   -139.5,
+   -700.0
+  ],
+  "t": [
+   13.0,
+   4.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "AC750-500-B": {
+  "D": 75.0,
+  "efl": 500.0,
+  "R": [
+   382.5,
+   -182.1,
+   -471.2
+  ],
+  "t": [
+   11.0,
+   4.0
+  ],
+  "g": [
+   "N-BK7",
+   "N-SF2"
+  ],
+  "kind": "achromat-B",
+  "trust": "medium: same radii as the A-coated part"
+ },
+ "LBF254-050": {
+  "D": 25.4,
+  "efl": 50.0,
+  "R": [
+   30.06,
+   -172.0
+  ],
+  "t": [
+   6.5
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LB1471": {
+  "D": 25.4,
+  "efl": 50.0,
+  "R": [
+   50.6,
+   -50.6
+  ],
+  "t": [
+   5.2
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LA1131": {
+  "D": 25.4,
+  "efl": 49.8,
+  "R": [
+   1e+18,
+   -25.8
+  ],
+  "t": [
+   5.3
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LE1234": {
+  "D": 25.4,
+  "efl": 100.0,
+  "R": [
+   32.1,
+   82.2
+  ],
+  "t": [
+   3.6
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LE1104": {
+  "D": 25.4,
+  "efl": 150.0,
+  "R": [
+   49.1,
+   131.6
+  ],
+  "t": [
+   3.1
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LBF254-100": {
+  "D": 25.4,
+  "efl": 100.0,
+  "R": [
+   60.02,
+   -353.3
+  ],
+  "t": [
+   4.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LBF254-200": {
+  "D": 25.4,
+  "efl": 200.0,
+  "R": [
+   121.5,
+   -684.5
+  ],
+  "t": [
+   4.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LA1979": {
+  "D": 50.8,
+  "efl": 199.3,
+  "R": [
+   1e+18,
+   -103.0
+  ],
+  "t": [
+   6.2
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LB1294": {
+  "D": 25.4,
+  "efl": 175.0,
+  "R": [
+   179.8,
+   -179.8
+  ],
+  "t": [
+   2.9
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LB1199": {
+  "D": 50.8,
+  "efl": 200.0,
+  "R": [
+   205.0,
+   -205.0
+  ],
+  "t": [
+   6.2
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LE1015": {
+  "D": 50.8,
+  "efl": 200.0,
+  "R": [
+   65.2,
+   171.6
+  ],
+  "t": [
+   6.2
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LC1120": {
+  "D": 25.4,
+  "efl": -99.6,
+  "R": [
+   1e+18,
+   51.5
+  ],
+  "t": [
+   4.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LC1715": {
+  "D": 25.4,
+  "efl": -49.8,
+  "R": [
+   1e+18,
+   25.7
+  ],
+  "t": [
+   3.5
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LD1613": {
+  "D": 25.4,
+  "efl": -100.0,
+  "R": [
+   -103.7,
+   103.7
+  ],
+  "t": [
+   4.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LD1464": {
+  "D": 25.4,
+  "efl": -50.0,
+  "R": [
+   -52.0,
+   52.0
+  ],
+  "t": [
+   3.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LF1822": {
+  "D": 25.4,
+  "efl": -100.0,
+  "R": [
+   100.0,
+   33.7
+  ],
+  "t": [
+   3.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LF1097": {
+  "D": 25.4,
+  "efl": -200.0,
+  "R": [
+   100.0,
+   50.2
+  ],
+  "t": [
+   3.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LA1229": {
+  "D": 25.4,
+  "efl": 174.4,
+  "R": [
+   1e+18,
+   -90.1
+  ],
+  "t": [
+   2.9
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LC1611": {
+  "D": 50.8,
+  "efl": -149.4,
+  "R": [
+   1e+18,
+   77.2
+  ],
+  "t": [
+   4.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LD1170": {
+  "D": 25.4,
+  "efl": -75.0,
+  "R": [
+   -77.9,
+   77.9
+  ],
+  "t": [
+   3.5
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ },
+ "LF1988": {
+  "D": 25.4,
+  "efl": -500.0,
+  "R": [
+   250.0,
+   126.3
+  ],
+  "t": [
+   3.0
+  ],
+  "g": [
+   "N-BK7"
+  ],
+  "kind": "singlet",
+  "trust": "repo stock.py (N-BK7 singlet)"
+ }
+}

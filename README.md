@@ -62,3 +62,10 @@ collects **2.0× the light of Design 3** at better image quality (RMS 7.8 / 10.4
 Swappable stop plates (Ø10.5 / Ø12.6 / Ø14.7) trade light for depth of field in the same barrel. Also documents a correction to the
 P4 signal model (`FLUX_MODE=1` in `src/simulate_images.py`).
 OpticStudio walkthrough for Design 4A: `docs/DESIGN4A_ZEMAX.md`.
+
+## Event camera (IDS DS-UE-39B4XLS-E, IMX636), single eye — Design E2
+`docs/IMX636_STOCK_DESIGN.md`: separate monocular design for the IMX636 event camera (4.86 µm pixels, 6.22 × 3.50 mm,
+C-mount), designed and simulated in Optiland (`src/imx636/`, results in `results/imx636/`). Two stock lenses,
+**AC254-100-B (reversed) + iris + AC254-040-B**, m = 0.30 (eye field 20.7 × 11.7 mm, 16.2 µm per pixel), working f/2.1,
+eye → lens 135 mm. Lenses and spacing were chosen to maximise the P4 peak-pixel signal over ±1 mm of eye depth, with an
+LED about 20° off axis so P1 and P4 never overlap over −15°…+20° of gaze. This does not replace the selected Lux19HS design above.
